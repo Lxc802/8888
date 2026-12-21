@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
+  <meta name="theme-color" content="#080714" />
+  <title>NEON EXFIL — 夜幕回收</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main id="world"></main>
+  <div class="scanline"></div>
+  <header class="hud-top"><div class="logo">N<span>EXFIL</span><small>RECOVERY UNIT / 09</small></div><div class="objective"><small>当前任务</small><strong id="objective">收集数据核心 <b id="cores">0 / 3</b></strong></div><div class="clock"><i></i><b id="timer">04:00</b><small>撤离窗口</small></div></header>
+  <div class="crosshair"><i></i></div>
+  <div class="reticle-tip" id="tip">WASD 移动 · SPACE 跳跃 · E 回收核心 · 到达绿色撤离信标</div>
+  <section class="bottom-hud"><div class="vitals"><div class="hp-head"><span>SUIT INTEGRITY</span><b id="hpText">100%</b></div><div class="hp-track"><i id="hp"></i></div><div class="armor-line"><span>ARMOR</span><b>MK-II</b><span class="ammo-label">AMMO</span><b><em id="ammo">24</em> / 96</b></div></div><div class="weapon"><div class="weapon-mark">◈</div><div><strong>VX-9</strong><small>BURST CARBINE</small></div><div class="firemode">3-RND<br>BURST</div></div></section>
+  <div class="hit-flash" id="hitFlash"></div>
+  <div class="mobile-pad"><div id="joy" class="joy"><i id="stick"></i></div><div class="mobile-buttons"><button id="jump" class="jump">跃</button><button id="interact" class="interact">回收</button><button id="fire" class="fire">开火</button><button id="reload" class="reload">换弹</button></div></div>
+  <section id="start" class="screen"><div class="screen-art"><div class="sun-ring"></div><div class="tower t1"></div><div class="tower t2"></div><div class="tower t3"></div><div class="street-light"></div></div><div class="start-content"><div class="eyebrow">NIGHT OPERATIONS · EXTRACTION CONTRACT</div><h1>NEON<br><span>EXFIL</span></h1><p>潜入失控的霓虹城区，夺回三枚数据核心，在撤离窗口关闭前抵达信标。</p><button id="startBtn">开始行动 <b>→</b></button><div class="controls-note">桌面：WASD 移动 · 空格跳跃 · 鼠标瞄准 · 左键射击 · E 回收 · R 换弹<br>移动端：横屏 · 左摇杆移动 · 右侧拖动视角 · 按钮操作</div></div><div class="screen-code">NIGHTFALL // 04:00 // SECTOR 09</div></section>
+  <section id="end" class="screen hidden"><div class="end-card"><div class="eyebrow" id="endTag">EXTRACTION COMPLETE</div><h2 id="endTitle">数据已回收</h2><p id="endText">任务完成。</p><button id="again">再次部署　→</button></div></section>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.min.js"></script>
+  <script src="game.js"></script>
+</body>
+</html>
